@@ -1,0 +1,8 @@
+@import url("style.css");
+
+body { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; overflow: hidden; }
+.error-code { font-size: 10rem; font-family: var(--font-heading); font-weight: 800; background: var(--gradient-primary); -webkit-background-clip: text; -webkit-text-fill-color: transparent; line-height: 1; margin-bottom: 1rem; position: relative; }
+.error-code::after { content: '404'; position: absolute; left: 0; top: 0; width: 100%; color: transparent; background: repeating-linear-gradient(45deg, transparent, transparent 10px, rgba(0,242,254,0.1) 10px, rgba(0,242,254,0.1) 20px); -webkit-background-clip: text; z-index: -1; filter: blur(4px); }
+.error-msg { font-size: 1.5rem; margin-bottom: 2rem; color: var(--text-secondary); }
+.robot-icon { font-size: 4rem; color: var(--accent-cyan); margin-bottom: 1rem; animation: float 3s ease-in-out infinite; }
+@keyframes float { 0% { transform: translateY(0px); } 50% { transform: translateY(-10px); } 100% { transform: translateY(0px); } }

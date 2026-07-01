@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Stackly</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+
+    <div class="auth-card">
+        <a href="index.html" style="text-decoration: none; color: inherit;">
+            <div class="logo-container">
+                <img src="assets/logo.webp" alt="Stackly Logo" class="auth-logo">
+            </div>
+        </a>
+
+        <div class="header-text">
+            <h1>Welcome Back</h1>
+            <p>Enter your credentials to access the portal.</p>
+        </div>
+
+        <form id="login-form">
+            <div class="form-group">
+                <label>Select Role</label>
+                <div class="input-wrapper">
+                    <select id="role-select" required>
+                        <option value="" disabled selected hidden>Select Role</option>
+                        <option value="admin">Administrator</option>
+                        <option value="user">User </option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Email Address</label>
+                <div class="input-wrapper">
+                    <input type="email" placeholder="user@stackly.org" required>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Password</label>
+                <div class="input-wrapper">
+                    <input type="password" placeholder="••••••••" required>
+                    <i class="fa-regular fa-eye eye-icon"></i>
+                </div>
+            </div>
+
+            <div class="options-row">
+                <label class="checkbox-wrapper">
+                    <input type="checkbox">
+                    <span>Remember me</span>
+                </label>
+                <a href="404.html" class="forgot-link">Forgot password?</a>
+            </div>
+
+            <button type="submit" class="btn-submit">Login to Account</button>
+        </form>
+
+        <div class="footer-text">
+            New here? <a href="signup.html">Create an account</a>
+        </div>
+    </div>
+
+    <script>
+        // Password toggle logic
+        document.querySelector('.eye-icon').addEventListener('click', function() {
+            const input = this.previousElementSibling;
+            if (input.type === 'password') {
+                input.type = 'text';
+                this.classList.remove('fa-eye');
+                this.classList.add('fa-eye-slash');
+            } else {
+                input.type = 'password';
+                this.classList.remove('fa-eye-slash');
+                this.classList.add('fa-eye');
+            }
+        });
+
+        // Form submission and redirection logic
+        document.getElementById('login-form').addEventListener('submit', function(e) {
+            e.preventDefault(); // Prevent default form submission
+            
+            const role = document.getElementById('role-select').value;
+            
+            if (role === 'admin') {
+                window.location.href = 'admin-dashboard.html';
+            } else if (role === 'user') {
+                window.location.href = 'user-dashboard.html';
+            }
+        });
+    </script>
+</body>
+</html>
+
+
+
+

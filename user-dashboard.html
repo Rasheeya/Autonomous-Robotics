@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Dashboard - Stackly</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/user-dashboard.css">
+</head>
+<body>
+    <div class="sidebar">
+        <a href="index.html" class="logo"><img src="assets/logo.webp" alt="Stackly Logo" ></a>
+        <a href="#" class="nav-item active" data-target="dashboard-section"><i class="fa-solid fa-house-user"></i> My Dashboard</a>
+        <a href="#" class="nav-item" data-target="devices-section"><i class="fa-solid fa-microchip"></i> My Devices</a>
+        <a href="#" class="nav-item" data-target="billing-section"><i class="fa-solid fa-file-invoice-dollar"></i> Billing</a>
+        <a href="#" class="nav-item" data-target="settings-section"><i class="fa-solid fa-gear"></i> Settings</a>
+        <a href="login.html" class="nav-item" style="margin-top: auto;"><i class="fa-solid fa-arrow-right-from-bracket"></i> Logout</a>
+    </div>
+    
+    <div class="main-content">
+        <div class="topbar">
+            <button class="mobile-sidebar-btn" onclick="document.querySelector('.sidebar').classList.toggle('show')"><i class="fa-solid fa-bars"></i></button>
+            <div class="topbar-title">
+                <span class="desktop-text">Welcome, John</span>
+                <a href="login.html"><img src="assets/logo.webp" alt="Stackly Logo" class="mobile-logo" style="display: none;"></a>
+            </div>
+            <div class="user-profile">
+                <span>John Doe</span>
+                <img src="assets/image_5411d422.webp" alt="User">
+            </div>
+        </div>
+        
+        <!-- DASHBOARD SECTION -->
+        <div id="dashboard-section" class="content-section active">
+            <div class="dashboard-grid">
+                <div class="stat-card">
+                    <h3>Registered Devices</h3>
+                    <div class="value">4</div>
+                </div>
+                <div class="stat-card">
+                    <h3>Energy Usage (kWh)</h3>
+                    <div class="value">124.5</div>
+                </div>
+                <div class="stat-card">
+                    <h3>Current Plan</h3>
+                    <div class="value" style="font-size: 1.5rem; margin-top: 0.5rem; color: #fff;">Smart Home Pro</div>
+                </div>
+            </div>
+            
+            <!-- My Projects Grid -->
+            <h2 style="font-size: 1.25rem; margin-bottom: 1rem;">My Active Projects</h2>
+            <div class="dashboard-grid" >
+                <div class="stat-card" style="padding: 1.5rem; display: flex; justify-content: space-between; align-items: center;">
+                    <div>
+                        <h3 style="font-size: 1.1rem; color: #fff; margin-bottom: 0.25rem;">Downtown Traffic Grid</h3>
+                        <p style="font-size: 0.875rem; color: var(--text-secondary); margin: 0;">Deployment Phase 2</p>
+                    </div>
+                    <div style="background: rgba(112,0,255,0.1); color: var(--accent-purple); padding: 0.5rem 1rem; border-radius: 50px; font-weight: 600; font-size: 0.8rem;">In Progress</div>
+                </div>
+                
+                <div class="stat-card" style="padding: 1.5rem; display: flex; justify-content: space-between; align-items: center;">
+                    <div>
+                        <h3 style="font-size: 1.1rem; color: #fff; margin-bottom: 0.25rem;">Medical Drone Route 7</h3>
+                        <p style="font-size: 0.875rem; color: var(--text-secondary); margin: 0;">Maintenance Mode</p>
+                    </div>
+                    <div style="background: rgba(0, 242, 254, 0.1); color: var(--accent-cyan); padding: 0.5rem 1rem; border-radius: 50px; font-weight: 600; font-size: 0.8rem;">Completed</div>
+                </div>
+            </div>
+            
+            <div class="dashboard-split-60-40">
+                <div class="activity-feed">
+                    <h2 style="font-size: 1.25rem; margin-bottom: 1rem;">Recent Activity</h2>
+                    <div class="activity-item">
+                        <div class="activity-icon"><i class="fa-solid fa-bolt"></i></div>
+                        <div class="activity-details">
+                            <h4>Smart Meter Synced</h4>
+                            <p>Your energy meter successfully reported usage data to the grid.</p>
+                            <span style="font-size: 0.75rem; color: var(--text-secondary);">2 hours ago</span>
+                        </div>
+                    </div>
+                    <div class="activity-item">
+                        <div class="activity-icon"><i class="fa-solid fa-credit-card"></i></div>
+                        <div class="activity-details">
+                            <h4>Payment Processed</h4>
+                            <p>Monthly subscription fee of $29.99 was processed.</p>
+                            <span style="font-size: 0.75rem; color: var(--text-secondary);">Yesterday</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Robot Status Cards -->
+                <div class="activity-feed">
+                    <h2 style="font-size: 1.25rem; margin-bottom: 2rem; text-align: center;">Fleet Health Status</h2>
+                    
+                    <div class="dashboard-split-50">`n                        <div style="text-align: center;">
+                            <div class="circle-wrap" style="--percent: 92%;">
+                                <div class="progress"></div>
+                                <div class="inner">92%</div>
+                            </div>
+                            <h4 style="margin-top: 1rem; font-size: 0.9rem;">Battery Life</h4>
+                        </div>
+                        
+                        <div style="text-align: center;">
+                            <div class="circle-wrap" style="--percent: 100%;">
+                                <div class="progress" style="background: conic-gradient(#00ff88 0%, #00ff88 var(--percent), transparent var(--percent), transparent 100%);"></div>
+                                <div class="inner">100%</div>
+                            </div>
+                            <h4 style="margin-top: 1rem; font-size: 0.9rem;">System Integrity</h4>
+                        </div>
+                    </div>
+                    
+                    <div style="margin-top: 2rem; text-align: center;">
+                        <p style="font-size: 0.875rem; color: var(--text-secondary);">All registered robotic units are functioning within optimal parameters.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- DEVICES SECTION -->
+        <div id="devices-section" class="content-section">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;">
+                <h2 style="font-size: 1.25rem;">My Connected Devices</h2>
+                <button class="btn-save" onclick="window.location.href='404.html'"><i class="fa-solid fa-plus"></i> Register Device</button>
+            </div>
+            
+            <div class="table-responsive"><table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Device Name</th>
+                        <th>Type</th>
+                        <th>IP Address</th>
+                        <th>Status</th>
+                        <th>Power Control</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><i class="fa-solid fa-house-signal" style="color: var(--accent-purple); margin-right: 10px;"></i> Smart Home Hub</td>
+                        <td>Controller</td>
+                        <td>192.168.1.10</td>
+                        <td><span class="status-badge" style="background: rgba(0, 255, 136, 0.1); color: #00ff88;">Online</span></td>
+                        <td>
+                            <label class="switch">
+                                <input type="checkbox" checked>
+                                <span class="slider"></span>
+                            </label>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><i class="fa-solid fa-video" style="color: var(--accent-purple); margin-right: 10px;"></i> Security Cam - Front</td>
+                        <td>Sensor</td>
+                        <td>192.168.1.12</td>
+                        <td><span class="status-badge" style="background: rgba(0, 255, 136, 0.1); color: #00ff88;">Online</span></td>
+                        <td>
+                            <label class="switch">
+                                <input type="checkbox" checked>
+                                <span class="slider"></span>
+                            </label>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><i class="fa-solid fa-plane" style="color: var(--accent-purple); margin-right: 10px;"></i> Delivery Drone Mk.II</td>
+                        <td>Autonomous</td>
+                        <td>10.0.4.221</td>
+                        <td><span class="status-badge" style="background: rgba(255, 170, 0, 0.1); color: #ffaa00;">Charging</span></td>
+                        <td>
+                            <label class="switch">
+                                <input type="checkbox">
+                                <span class="slider"></span>
+                            </label>
+                        </td>
+                    </tr>
+                </tbody>
+            </table></div>
+        </div>
+
+        <!-- BILLING SECTION -->
+        <div id="billing-section" class="content-section">
+            <h2 style="font-size: 1.25rem; margin-bottom: 1.5rem;">Billing & Subscription</h2>
+            
+            <div class="dashboard-grid" >
+                <div class="stat-card" style="background: linear-gradient(135deg, rgba(112,0,255,0.2) 0%, rgba(0,0,0,0) 100%); border-color: var(--accent-purple);">
+                    <h3 style="color: #fff; font-size: 1.25rem;">Smart Home Pro</h3>
+                    <div class="value" style="font-size: 2.5rem; margin: 1rem 0;">$29.99<span style="font-size: 1rem; color: var(--text-secondary);">/mo</span></div>
+                    <p style="font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 1.5rem;">Next billing date: July 15, 2026</p>
+                    <button class="btn-save" style="width: 100%; background: transparent; border: 1px solid var(--accent-purple); color: var(--accent-purple);" onclick="window.location.href='404.html'">Upgrade Plan</button>
+                </div>
+                
+                <div class="stat-card">
+                    <h3 style="margin-bottom: 1rem; color: #fff; font-size: 1.1rem;">Payment Method</h3>
+                    <div style="display: flex; align-items: center; gap: 1rem; background: rgba(255,255,255,0.05); padding: 1rem; border-radius: 8px; margin-bottom: 1rem;">
+                        <i class="fa-brands fa-cc-visa" style="font-size: 2rem; color: #fff;"></i>
+                        <div style="flex-grow: 1;">
+                            <div style="font-weight: 600;">Visa ending in 4242</div>
+                            <div style="font-size: 0.8rem; color: var(--text-secondary);">Expires 12/28</div>
+                        </div>
+                        <button style="background: transparent; border: none; color: var(--accent-purple); cursor: pointer; font-weight: 600;" onclick="window.location.href='404.html'">Edit</button>
+                    </div>
+                    <button class="btn-save" onclick="window.location.href='404.html'"><i class="fa-solid fa-plus"></i> Add Payment Method</button>
+                </div>
+            </div>
+
+            <h3 style="font-size: 1.1rem; margin-top: 2rem; margin-bottom: 1rem;">Billing History</h3>
+            <div class="table-responsive"><table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Description</th>
+                        <th>Amount</th>
+                        <th>Status</th>
+                        <th>Invoice</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Jun 15, 2026</td>
+                        <td>Smart Home Pro - Monthly</td>
+                        <td>$29.99</td>
+                        <td><span class="billing-status status-paid">Paid</span></td>
+                        <td><a href="404.html" style="color: var(--accent-purple);"><i class="fa-solid fa-download"></i> PDF</a></td>
+                    </tr>
+                    <tr>
+                        <td>May 15, 2026</td>
+                        <td>Smart Home Pro - Monthly</td>
+                        <td>$29.99</td>
+                        <td><span class="billing-status status-paid">Paid</span></td>
+                        <td><a href="404.html" style="color: var(--accent-purple);"><i class="fa-solid fa-download"></i> PDF</a></td>
+                    </tr>
+                    <tr>
+                        <td>Apr 15, 2026</td>
+                        <td>Smart Home Pro - Monthly</td>
+                        <td>$29.99</td>
+                        <td><span class="billing-status status-paid">Paid</span></td>
+                        <td><a href="404.html" style="color: var(--accent-purple);"><i class="fa-solid fa-download"></i> PDF</a></td>
+                    </tr>
+                </tbody>
+            </table></div>
+        </div>
+
+        <!-- SETTINGS SECTION -->
+        <div id="settings-section" class="content-section">
+            <h2 style="font-size: 1.25rem; margin-bottom: 1.5rem;">Profile Settings</h2>
+            
+            <div style="background: var(--bg-card); padding: 2rem; border-radius: 8px; border: var(--card-border); max-width: 600px;">
+                
+                <div style="display: flex; align-items: center; gap: 1.5rem; margin-bottom: 2rem;">
+                    <img src="assets/image_5411d422.webp&size=100" style="border-radius: 50%; border: 3px solid var(--accent-purple);">
+                    <div>
+                        <button class="btn-save" style="margin-bottom: 0.5rem; display: block;" onclick="window.location.href='404.html'">Upload New Avatar</button>
+                        <span style="font-size: 0.8rem; color: var(--text-secondary);">JPG or PNG, max 2MB.</span>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" value="John Doe">
+                </div>
+                
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" value="john.doe@example.com">
+                </div>
+
+                <div class="form-group">
+                    <label>Notification Preferences</label>
+                    <div style="margin-top: 1rem; display: flex; flex-direction: column; gap: 1rem;">
+                        <label style="display: flex; align-items: center; gap: 1rem; color: #fff; cursor: pointer;">
+                            <input type="checkbox" checked style="width: auto;"> Receive email alerts for device offline status
+                        </label>
+                        <label style="display: flex; align-items: center; gap: 1rem; color: #fff; cursor: pointer;">
+                            <input type="checkbox" checked style="width: auto;"> Receive weekly energy usage reports
+                        </label>
+                        <label style="display: flex; align-items: center; gap: 1rem; color: #fff; cursor: pointer;">
+                            <input type="checkbox" style="width: auto;"> Participate in beta testing programs
+                        </label>
+                    </div>
+                </div>
+                
+                <button class="btn-save" style="margin-top: 1.5rem;" onclick="window.location.href='404.html'">Update Profile</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const navItems = document.querySelectorAll('.nav-item[data-target]');
+            const contentSections = document.querySelectorAll('.content-section');
+
+            navItems.forEach(item => {
+                item.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    
+                    // Remove active class from all nav items
+                    navItems.forEach(nav => nav.classList.remove('active'));
+                    
+                    // Add active class to clicked nav item
+                    item.classList.add('active');
+
+                    // Hide all content sections
+                    contentSections.forEach(section => {
+                        section.classList.remove('active');
+                    });
+
+                    // Show target content section
+                    const targetId = item.getAttribute('data-target');
+                    document.querySelector('.sidebar').classList.remove('show');
+                    document.getElementById(targetId).classList.add('active');
+                });
+            });
+        });
+    </script>
+</body>
+</html>
+
+
+
+
+
+
+

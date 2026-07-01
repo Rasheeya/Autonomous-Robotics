@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Stackly</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/admin-dashboard.css">
+</head>
+<body>
+    <div class="sidebar">
+        <a href="index.html" class="logo"><img src="assets/logo.webp" alt="Stackly Logo" ></a>
+        <a href="#" class="nav-item active" data-target="dashboard-section"><i class="fa-solid fa-chart-line"></i> Dashboard</a>
+        <a href="#" class="nav-item" data-target="users-section"><i class="fa-solid fa-users"></i> Users</a>
+        <a href="#" class="nav-item" data-target="sensors-section"><i class="fa-solid fa-microchip"></i> Sensors</a>
+        <a href="#" class="nav-item" data-target="settings-section"><i class="fa-solid fa-gear"></i> Settings</a>
+        <a href="login.html" class="nav-item" style="margin-top: auto;"><i class="fa-solid fa-arrow-right-from-bracket"></i> Logout</a>
+    </div>
+    
+    <div class="main-content">
+        <div class="topbar">
+            <button class="mobile-sidebar-btn" onclick="document.querySelector('.sidebar').classList.toggle('show')"><i class="fa-solid fa-bars"></i></button>
+            <div class="topbar-title">
+                <span class="desktop-text">Admin Overview</span>
+                <a href="login.html"><img src="assets/logo.webp" alt="Stackly Logo" class="mobile-logo" style="display: none;"></a>
+            </div>
+            <div class="user-profile">
+                <span>System Admin</span>
+                <img src="assets/image_86656526.webp" alt="Admin">
+            </div>
+        </div>
+        
+        <!-- DASHBOARD SECTION -->
+        <div id="dashboard-section" class="content-section active">
+            <div class="dashboard-grid">
+                <div class="stat-card">
+                    <h3>Total Active Nodes</h3>
+                    <div class="value">24,592</div>
+                </div>
+                <div class="stat-card">
+                    <h3>Network Load</h3>
+                    <div class="value">42%</div>
+                </div>
+                <div class="stat-card">
+                    <h3>Anomalies Detected</h3>
+                    <div class="value" style="color: #ffaa00;">3</div>
+                </div>
+                <div class="stat-card">
+                    <h3>System Uptime</h3>
+                    <div class="value">99.98%</div>
+                </div>
+            </div>
+            
+            <h2 style="font-size: 1.25rem; margin-top: 3rem; margin-bottom: 1rem;">Network Traffic Analytics (Last 7 Days)</h2>
+            <div class="chart-container" style="background: var(--bg-card); padding: 3rem 2rem 0; border: var(--card-border); border-radius: 8px; margin-bottom: 3rem;">
+                <div class="chart-bar" style="height: 40%;"><span>Mon</span></div>
+                <div class="chart-bar" style="height: 65%;"><span>Tue</span></div>
+                <div class="chart-bar" style="height: 50%;"><span>Wed</span></div>
+                <div class="chart-bar" style="height: 90%;"><span>Thu</span></div>
+                <div class="chart-bar" style="height: 75%;"><span>Fri</span></div>
+                <div class="chart-bar" style="height: 85%;"><span>Sat</span></div>
+                <div class="chart-bar" style="height: 60%;"><span>Sun</span></div>
+            </div>
+
+            <div class="dashboard-split-50">
+                <div>
+                    <h2 style="font-size: 1.25rem; margin-bottom: 1rem;">Recent Node Activity</h2>
+                    <div class="table-responsive"><table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Node ID</th>
+                                <th>Location</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>#NX-1042</td>
+                                <td>Sector 7G</td>
+                                <td><span class="status-badge status-active">Active</span></td>
+                            </tr>
+                            <tr>
+                                <td>#NX-0991</td>
+                                <td>Industrial East</td>
+                                <td><span class="status-badge status-warning">Calibrating</span></td>
+                            </tr>
+                            <tr>
+                                <td>#NX-2055</td>
+                                <td>Central Hub</td>
+                                <td><span class="status-badge status-active">Active</span></td>
+                            </tr>
+                            <tr>
+                                <td>#NX-3392</td>
+                                <td>North District</td>
+                                <td><span class="status-badge status-active">Active</span></td>
+                            </tr>
+                        </tbody>
+                    </table></div>
+                </div>
+                
+                <div>
+                    <h2 style="font-size: 1.25rem; margin-bottom: 1rem;">User Management</h2>
+                    <div class="table-responsive"><table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>User</th>
+                                <th>Role</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td style="display: flex; align-items: center; gap: 0.5rem;"><img src="assets/image_a4804484.webp" style="width: 25px; border-radius: 50%;"> John Doe</td>
+                                <td>City Planner</td>
+                                <td><span class="status-indicator status-online"></span>Online</td>
+                                <td><a href="404.html" style="color: var(--accent-cyan);">Edit</a></td>
+                            </tr>
+                            <tr>
+                                <td style="display: flex; align-items: center; gap: 0.5rem;"><img src="assets/image_f3708032.webp" style="width: 25px; border-radius: 50%;"> Jane Smith</td>
+                                <td>Operator</td>
+                                <td><span class="status-indicator status-offline"></span>Offline</td>
+                                <td><a href="404.html" style="color: var(--accent-cyan);">Edit</a></td>
+                            </tr>
+                            <tr>
+                                <td style="display: flex; align-items: center; gap: 0.5rem;"><img src="assets/image_91dbe899.webp" style="width: 25px; border-radius: 50%;"> Alan T.</td>
+                                <td>Admin</td>
+                                <td><span class="status-indicator status-online"></span>Online</td>
+                                <td><a href="404.html" style="color: var(--accent-cyan);">Edit</a></td>
+                            </tr>
+                            <tr>
+                                <td style="display: flex; align-items: center; gap: 0.5rem;"><img src="assets/image_ab4221c9.webp" style="width: 25px; border-radius: 50%;"> Sarah K.</td>
+                                <td>Mayor</td>
+                                <td><span class="status-indicator status-online"></span>Online</td>
+                                <td><a href="404.html" style="color: var(--accent-cyan);">Edit</a></td>
+                            </tr>
+                        </tbody>
+                    </table></div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- USERS SECTION -->
+        <div id="users-section" class="content-section">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;">
+                <h2 style="font-size: 1.25rem;">User Directory</h2>
+                <button class="btn-save" onclick="window.location.href='404.html'"><i class="fa-solid fa-plus"></i> Add New User</button>
+            </div>
+            
+            <div class="search-bar">
+                <i class="fa-solid fa-search"></i>
+                <input type="text" placeholder="Search users by name, role, or ID...">
+            </div>
+            
+            <div class="table-responsive"><table class="data-table" style="margin-bottom: 2rem;">
+                <thead>
+                    <tr>
+                        <th>User ID</th>
+                        <th>Name</th>
+                        <th>Role</th>
+                        <th>Department</th>
+                        <th>Last Login</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>USR-8492</td>
+                        <td style="display: flex; align-items: center; gap: 0.5rem;"><img src="assets/image_a4804484.webp" style="width: 25px; border-radius: 50%;"> John Doe</td>
+                        <td>City Planner</td>
+                        <td>Infrastructure</td>
+                        <td>2 mins ago</td>
+                        <td>
+                            <a href="404.html" style="color: var(--accent-cyan); margin-right: 10px;"><i class="fa-solid fa-pen"></i></a>
+                            <a href="404.html" style="color: #ffaa00;"><i class="fa-solid fa-trash"></i></a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>USR-1029</td>
+                        <td style="display: flex; align-items: center; gap: 0.5rem;"><img src="assets/image_f3708032.webp" style="width: 25px; border-radius: 50%;"> Jane Smith</td>
+                        <td>Operator</td>
+                        <td>Traffic Control</td>
+                        <td>1 hour ago</td>
+                        <td>
+                            <a href="404.html" style="color: var(--accent-cyan); margin-right: 10px;"><i class="fa-solid fa-pen"></i></a>
+                            <a href="404.html" style="color: #ffaa00;"><i class="fa-solid fa-trash"></i></a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>USR-3310</td>
+                        <td style="display: flex; align-items: center; gap: 0.5rem;"><img src="assets/image_91dbe899.webp" style="width: 25px; border-radius: 50%;"> Alan T.</td>
+                        <td>Admin</td>
+                        <td>System IT</td>
+                        <td>Online</td>
+                        <td>
+                            <a href="404.html" style="color: var(--accent-cyan); margin-right: 10px;"><i class="fa-solid fa-pen"></i></a>
+                            <a href="404.html" style="color: #ffaa00;"><i class="fa-solid fa-trash"></i></a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>USR-5591</td>
+                        <td style="display: flex; align-items: center; gap: 0.5rem;"><img src="assets/image_ab4221c9.webp" style="width: 25px; border-radius: 50%;"> Sarah K.</td>
+                        <td>Mayor</td>
+                        <td>Executive</td>
+                        <td>Yesterday</td>
+                        <td>
+                            <a href="404.html" style="color: var(--accent-cyan); margin-right: 10px;"><i class="fa-solid fa-pen"></i></a>
+                            <a href="404.html" style="color: #ffaa00;"><i class="fa-solid fa-trash"></i></a>
+                        </td>
+                    </tr>
+                </tbody>
+            </table></div>
+        </div>
+
+        <!-- SENSORS SECTION -->
+        <div id="sensors-section" class="content-section">
+            <h2 style="font-size: 1.25rem; margin-bottom: 1.5rem;">Sensor Grid Status</h2>
+            
+            <div class="dashboard-grid">
+                <div class="stat-card sensor-card active" style="text-align: center;">
+                    <i class="fa-solid fa-temperature-half sensor-icon"></i>
+                    <h3>Environment Sensors</h3>
+                    <div class="value">12,400</div>
+                    <p style="font-size: 0.8rem; color: var(--text-secondary); margin-top: 0.5rem;">99% Online</p>
+                </div>
+                <div class="stat-card sensor-card" style="text-align: center;">
+                    <i class="fa-solid fa-traffic-light sensor-icon"></i>
+                    <h3>Traffic Cameras</h3>
+                    <div class="value">8,150</div>
+                    <p style="font-size: 0.8rem; color: var(--text-secondary); margin-top: 0.5rem;">95% Online</p>
+                </div>
+                <div class="stat-card sensor-card" style="text-align: center;">
+                    <i class="fa-solid fa-bolt sensor-icon"></i>
+                    <h3>Smart Grids</h3>
+                    <div class="value">4,042</div>
+                    <p style="font-size: 0.8rem; color: var(--text-secondary); margin-top: 0.5rem;">100% Online</p>
+                </div>
+            </div>
+
+            <h2 style="font-size: 1.25rem; margin-bottom: 1rem; margin-top: 2rem;">Critical Sensor Alerts</h2>
+            <div class="table-responsive"><table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Sensor ID</th>
+                        <th>Type</th>
+                        <th>Location</th>
+                        <th>Battery</th>
+                        <th>Signal</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>ENV-A12</td>
+                        <td>Air Quality</td>
+                        <td>Downtown</td>
+                        <td><div style="width: 100%; background: #333; height: 6px; border-radius: 3px;"><div style="width: 15%; background: #ff4444; height: 100%; border-radius: 3px;"></div></div></td>
+                        <td>Low</td>
+                        <td><span class="status-badge" style="background: rgba(255,68,68,0.1); color: #ff4444; border: 1px solid rgba(255,68,68,0.2);">Needs Replacement</span></td>
+                    </tr>
+                    <tr>
+                        <td>TRF-B99</td>
+                        <td>Camera</td>
+                        <td>Highway 401</td>
+                        <td><div style="width: 100%; background: #333; height: 6px; border-radius: 3px;"><div style="width: 80%; background: var(--accent-cyan); height: 100%; border-radius: 3px;"></div></div></td>
+                        <td>Lost</td>
+                        <td><span class="status-badge status-warning">Connection Error</span></td>
+                    </tr>
+                </tbody>
+            </table></div>
+        </div>
+
+        <!-- SETTINGS SECTION -->
+        <div id="settings-section" class="content-section">
+            <h2 style="font-size: 1.25rem; margin-bottom: 1.5rem;">System Configuration</h2>
+            
+            <div style="background: var(--bg-card); padding: 2rem; border-radius: 8px; border: var(--card-border); max-width: 600px;">
+                <div class="form-group">
+                    <label>City Name Designation</label>
+                    <input type="text" value="Stackly Prime">
+                </div>
+                
+                <div class="form-group">
+                    <label>Global Maintenance Mode</label>
+                    <select>
+                        <option>Inactive (Normal Operations)</option>
+                        <option>Scheduled (Nightly)</option>
+                        <option>Active (Emergency Override)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Alert Threshold (Anomalies/hr)</label>
+                    <input type="number" value="15">
+                </div>
+                
+                <div class="form-group">
+                    <label>Default Admin Theme</label>
+                    <select>
+                        <option>Cyber Dark (Neon Cyan)</option>
+                        <option>Midnight Purple</option>
+                        <option>High Contrast</option>
+                    </select>
+                </div>
+
+                <button class="btn-save" style="margin-top: 1rem;" onclick="window.location.href='404.html'">Save Configurations</button>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const navItems = document.querySelectorAll('.nav-item[data-target]');
+            const contentSections = document.querySelectorAll('.content-section');
+
+            navItems.forEach(item => {
+                item.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    
+                    // Remove active class from all nav items
+                    navItems.forEach(nav => nav.classList.remove('active'));
+                    
+                    // Add active class to clicked nav item
+                    item.classList.add('active');
+
+                    // Hide all content sections
+                    contentSections.forEach(section => {
+                        section.classList.remove('active');
+                    });
+
+                    // Show target content section
+                    const targetId = item.getAttribute('data-target');
+                    document.querySelector('.sidebar').classList.remove('show');
+                    document.getElementById(targetId).classList.add('active');
+                });
+            });
+        });
+    </script>
+</body>
+</html>
+
+
+
+
+
+
+

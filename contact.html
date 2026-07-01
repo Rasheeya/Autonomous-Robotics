@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Stackly</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo"><img src="assets/logo.webp" alt="Stackly Logo" ></a>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="project.html">Projects</a>
+                <a href="robots.html">Robots</a>
+                <a href="technology.html">Technology</a>
+                <a href="Services.html">Services</a>
+                <a href="blog.html">Blog</a>
+                <a href="contact.html" class="active">Contact</a>
+                <a href="login.html" class="btn btn-primary mobile-login-btn">Login</a>
+            </nav>
+                        <div class="nav-actions"><a href="login.html" class="btn btn-primary">Login</a></div>
+            <button class="mobile-menu-btn" onclick="document.querySelector('.nav-links').classList.toggle('show')"><i class="fa-solid fa-bars"></i></button>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="hero hero-bg-section">
+        <div class="hero-bg-image" style="background-image: url('assets/image_2358c390.webp');"></div>
+        <div class="hero-bg-overlay"></div>
+        <div class="container hero-content-centered" data-aos="fade-up" data-aos-duration="1000">
+            <div class="badge" style="margin-bottom: 1.5rem;">Reach Out</div>
+            <h1>Get In <span class="text-gradient">Touch</span></h1>
+            <p>Ready to upgrade your urban infrastructure? Let's talk.</p>
+            <div class="hero-buttons">
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="about" style="padding-top: 3rem;">
+        <div class="container contact-grid">
+            <div class="contact-info" data-aos="fade-right">
+                <h3>Contact Information</h3>
+                <p>Ready to upgrade your urban infrastructure? Reach out to our global team of experts.</p>
+                <div class="info-item"><i class="fa-solid fa-location-dot"></i><span>100 Innovation Drive, Neo Tokyo, NT 10001</span></div>
+                <div class="info-item"><i class="fa-solid fa-envelope"></i><span>hello@stackly.ai</span></div>
+                <div class="info-item"><i class="fa-solid fa-phone"></i><span>+1 (800) 555-0199</span></div>
+            </div>
+            <div class="contact-form" data-aos="fade-left">
+                <form action="404.html">
+                    <div class="form-group">
+                        <label>Name</label>
+                        <input type="text" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" placeholder="john@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Message</label>
+                        <textarea rows="4" placeholder="How can we help?" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-glow" style="width: 100%;">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Global Offices -->
+    <section class="solutions">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Our <span class="text-gradient">Global Offices</span></h2>
+            </div>
+            <div class="solutions-grid">
+                <div class="solution-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-icon"><i class="fa-solid fa-building"></i></div>
+                    <h3>Neo Tokyo (HQ)</h3>
+                    <p>100 Innovation Drive, NT 10001<br>+1 (800) 555-0199</p>
+                </div>
+                <div class="solution-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-icon"><i class="fa-solid fa-building"></i></div>
+                    <h3>London Hub</h3>
+                    <p>42 Canary Wharf, E14 5AB<br>+44 20 7946 0958</p>
+                </div>
+                <div class="solution-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card-icon"><i class="fa-solid fa-building"></i></div>
+                    <h3>New York</h3>
+                    <p>77 Silicon Alley, NY 10010<br>+1 (212) 555-0187</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="about" style="padding-top: 3rem;">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Frequently Asked <span class="text-gradient">Questions</span></h2>
+            </div>
+            <div class="about-container" >
+                <div class="faq-item" data-aos="fade-up" style="background: var(--bg-card); padding: 2rem; border-radius: 8px; border: var(--card-border);">
+                    <h3 style="color: var(--accent-cyan); margin-bottom: 0.5rem;">How quickly can you deploy a smart grid?</h3>
+                    <p style="margin: 0;">Depending on the size of the sector, basic IoT networking can be retrofitted within 3-6 months.</p>
+                </div>
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="100" style="background: var(--bg-card); padding: 2rem; border-radius: 8px; border: var(--card-border);">
+                    <h3 style="color: var(--accent-cyan); margin-bottom: 0.5rem;">Do you provide hardware maintenance?</h3>
+                    <p style="margin: 0;">Yes, our robots self-diagnose and we dispatch human engineers for critical hardware failures within 2 hours globally.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-col about-col">
+                <a href="index.html" class="logo">
+                    <img src="assets/logo.webp" alt="Stackly Logo" >
+                </a>
+                <p>Leading the revolution in autonomous robotics and smart city infrastructure globally.</p>
+                <div class="social-links">
+                    <a href="404.html"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="404.html"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="404.html"><i class="fa-brands fa-github"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Solutions</h4>
+                <ul>
+                    <li><a href="services.html">Traffic AI</a></li>
+                    <li><a href="technology.html">Smart Grid</a></li>
+                    <li><a href="robots.html">Public Safety</a></li>
+                    <li><a href="project.html">Drone Delivery</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="research.html">Research</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col newsletter-col">
+                <h4>Newsletter</h4>
+                <p>Subscribe to get the latest updates on smart city technology.</p>
+                <form class="newsletter-form" action="404.html">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <p>&copy; 2026 Stackly Solutions. All rights reserved.</p>
+            <div class="legal-links">
+                <a href="404.html">Privacy Policy</a>
+                <a href="404.html">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ once: true, offset: 50, duration: 800 });
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('.navbar');
+            header.classList.toggle('scrolled', window.scrollY > 50);
+        });
+    </script>
+</body>
+</html>
+
+
+
+
+
+

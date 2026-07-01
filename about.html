@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Stackly</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/about.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo"><img src="assets/logo.webp" alt="Stackly Logo" ></a>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html" class="active">About</a>
+                <a href="project.html">Projects</a>
+                <a href="robots.html">Robots</a>
+                <a href="technology.html">Technology</a>
+                <a href="Services.html">Services</a>
+                <a href="blog.html">Blog</a>
+                <a href="contact.html">Contact</a>
+                <a href="login.html" class="btn btn-primary mobile-login-btn">Login</a>
+            </nav>
+                        <div class="nav-actions"><a href="login.html" class="btn btn-primary">Login</a></div>
+            <button class="mobile-menu-btn" onclick="document.querySelector('.nav-links').classList.toggle('show')"><i class="fa-solid fa-bars"></i></button>
+        </div>
+    </header>
+    <!-- Page Header -->
+    <section class="hero hero-bg-section">
+        <div class="hero-bg-image" style="background-image: url('assets/image_7787d4ef.webp');"></div>
+        <div class="hero-bg-overlay"></div>
+        <div class="container hero-content-centered" data-aos="fade-up" data-aos-duration="1000">
+            <div class="badge" style="margin-bottom: 1.5rem;">Who We Are</div>
+            <h1>About <span class="text-gradient">Stackly</span></h1>
+            <p>Pioneering the next generation of smart, autonomous urban infrastructures across the globe.</p>
+            <div class="hero-buttons">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Content -->
+    <section class="about" style="padding-top: 3rem;">
+        <div class="container about-container">
+            <div class="about-image" data-aos="fade-right">
+                <img src="assets/image_4ac6cd50.webp" alt="Smart City Infrastructure">
+                <div class="experience-badge">
+                    <span class="number">15+</span>
+                    <span class="text">Years of<br>Innovation</span>
+                </div>
+            </div>
+            <div class="about-content" data-aos="fade-left">
+                <h2>Revolutionizing the Way We <span class="text-gradient">Live and Work</span></h2>
+                <p>We believe the future of humanity lies in smart, autonomous urban ecosystems. Our mission is to seamlessly integrate robotic technologies and data analytics into the very fabric of cities, enhancing the quality of life for all citizens.</p>
+                <ul class="feature-list">
+                    <li><i class="fa-solid fa-check-circle"></i> Highly secure and encrypted data networks.</li>
+                    <li><i class="fa-solid fa-check-circle"></i> Scalable AI infrastructure for growing populations.</li>
+                    <li><i class="fa-solid fa-check-circle"></i> Sustainable, green-first technological approach.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Values Section -->
+    <section class="solutions">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Our <span class="text-gradient">Core Values</span></h2>
+            </div>
+            <div class="solutions-grid">
+                <div class="solution-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-icon"><i class="fa-solid fa-earth-americas"></i></div>
+                    <h3>Sustainability</h3>
+                    <p>Building eco-friendly urban infrastructure that minimizes carbon footprints.</p>
+                </div>
+                <div class="solution-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h3>Security First</h3>
+                    <p>Uncompromised data protection for all citizens and city systems.</p>
+                </div>
+                <div class="solution-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card-icon"><i class="fa-solid fa-people-group"></i></div>
+                    <h3>Community</h3>
+                    <p>Enhancing the quality of life through accessible, autonomous tech.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team & Leadership Section -->
+    <section class="about" style="background-color: var(--bg-main);">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Our <span class="text-gradient">Leadership</span></h2>
+                <p>The visionaries behind Stackly's autonomous ecosystem.</p>
+            </div>
+            
+            <div class="solutions-grid" >
+                <div class="solution-card img-hover-zoom" data-aos="fade-up" data-aos-delay="100" style="padding: 0; overflow: hidden; text-align: center;">
+                    <img src="assets/image_a53821af.webp" class="img-grayscale" style="width: 100%; height: 250px; object-fit: cover;" alt="CEO">
+                    <div style="padding: 1.5rem;">
+                        <h3 style="margin-bottom: 0.25rem;">Dr. Alan Grant</h3>
+                        <p style="color: var(--accent-cyan); font-size: 0.9rem; margin-bottom: 0;">Chief Executive Officer</p>
+                    </div>
+                </div>
+                
+                <div class="solution-card img-hover-zoom" data-aos="fade-up" data-aos-delay="200" style="padding: 0; overflow: hidden; text-align: center;">
+                    <img src="assets/image_c834c8e8.webp" class="img-grayscale" style="width: 100%; height: 250px; object-fit: cover;" alt="CTO">
+                    <div style="padding: 1.5rem;">
+                        <h3 style="margin-bottom: 0.25rem;">Sarah Jenkins</h3>
+                        <p style="color: var(--accent-cyan); font-size: 0.9rem; margin-bottom: 0;">Chief Technology Officer</p>
+                    </div>
+                </div>
+                
+                <div class="solution-card img-hover-zoom" data-aos="fade-up" data-aos-delay="300" style="padding: 0; overflow: hidden; text-align: center;">
+                    <img src="assets/image_f904a82d.webp" class="img-grayscale" style="width: 100%; height: 250px; object-fit: cover;" alt="COO">
+                    <div style="padding: 1.5rem;">
+                        <h3 style="margin-bottom: 0.25rem;">Marcus Vance</h3>
+                        <p style="color: var(--accent-cyan); font-size: 0.9rem; margin-bottom: 0;">Head of Operations</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Milestones Timeline -->
+    <section class="solutions">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Our <span class="text-gradient">Journey</span></h2>
+                <p>Milestones that shaped the future of autonomous infrastructure.</p>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-item left-item" data-aos="fade-right">
+                    <div class="timeline-content">
+                        <h3 style="color: var(--accent-cyan);">2020: Foundation</h3>
+                        <p style="margin:0;">Stackly was founded with a mission to eliminate urban congestion through AI.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item right-item" data-aos="fade-left">
+                    <div class="timeline-content">
+                        <h3 style="color: var(--accent-cyan);">2022: Neo Tokyo Pilot</h3>
+                        <p style="margin:0;">Successfully deployed our first autonomous traffic grid, reducing emissions by 15%.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item left-item" data-aos="fade-right">
+                    <div class="timeline-content">
+                        <h3 style="color: var(--accent-cyan);">2024: NexaCore Beta</h3>
+                        <p style="margin:0;">Launched our proprietary centralized neural network to power global city nodes.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item right-item" data-aos="fade-left">
+                    <div class="timeline-content">
+                        <h3 style="color: var(--accent-cyan);">2026: Global Expansion</h3>
+                        <p style="margin:0;">Expanded operations to 12 major metropolitan areas worldwide.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta">
+        <div class="container cta-container" data-aos="fade-up" data-aos-duration="1000">
+            <div class="cta-content">
+                <h2>Join the Revolution</h2>
+                <p>Learn more about how Stackly is reshaping the world.</p>
+            </div>
+            <div class="cta-action">
+                <a href="404.html" class="btn btn-primary btn-large btn-glow">Get in Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-col about-col">
+                <a href="index.html" class="logo">
+                    <img src="assets/logo.webp" alt="Stackly Logo" >
+                </a>
+                <p>Leading the revolution in autonomous robotics and smart city infrastructure globally.</p>
+                <div class="social-links">
+                    <a href="404.html"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="404.html"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="404.html"><i class="fa-brands fa-github"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Solutions</h4>
+                <ul>
+                    <li><a href="services.html">Traffic AI</a></li>
+                    <li><a href="technology.html">Smart Grid</a></li>
+                    <li><a href="robots.html">Public Safety</a></li>
+                    <li><a href="project.html">Drone Delivery</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="research.html">Research</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col newsletter-col">
+                <h4>Newsletter</h4>
+                <p>Subscribe to get the latest updates on smart city technology.</p>
+                <form class="newsletter-form" action="404.html">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <p>&copy; 2026 Stackly Solutions. All rights reserved.</p>
+            <div class="legal-links">
+                <a href="404.html">Privacy Policy</a>
+                <a href="404.html">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ once: true, offset: 50, duration: 800, easing: 'ease-out-cubic' });
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('.navbar');
+            header.classList.toggle('scrolled', window.scrollY > 50);
+        });
+    </script>
+</body>
+</html>
+
+
+
+
+
+

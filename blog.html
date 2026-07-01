@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Stackly</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/blog.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo"><img src="assets/logo.webp" alt="Stackly Logo" ></a>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="project.html">Projects</a>
+                <a href="robots.html">Robots</a>
+                <a href="technology.html">Technology</a>
+                <a href="Services.html">Services</a>
+                <a href="blog.html" class="active">Blog</a>
+                <a href="contact.html">Contact</a>
+                <a href="login.html" class="btn btn-primary mobile-login-btn">Login</a>
+            </nav>
+                        <div class="nav-actions"><a href="login.html" class="btn btn-primary">Login</a></div>
+            <button class="mobile-menu-btn" onclick="document.querySelector('.nav-links').classList.toggle('show')"><i class="fa-solid fa-bars"></i></button>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="hero hero-bg-section">
+        <div class="hero-bg-image" style="background-image: url('assets/image_72fdedba.webp');"></div>
+        <div class="hero-bg-overlay"></div>
+        <div class="container hero-content-centered" data-aos="fade-up" data-aos-duration="1000">
+            <div class="badge" style="margin-bottom: 1.5rem;">Latest News</div>
+            <h1>Insights & <span class="text-gradient">Updates</span></h1>
+            <p>Stay updated with our latest thoughts on urban automation.</p>
+            <div class="hero-buttons">
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Grid -->
+    <section class="about" style="padding-top: 3rem;">
+        <div class="container">
+            <div class="blog-grid">
+                <!-- Post 1 -->
+                <div class="blog-card" data-aos="fade-up">
+                    <img src="assets/image_d55d9fa1.webp" class="blog-image" alt="AI Robotics">
+                    <div class="blog-content">
+                        <div class="blog-meta"><span>Oct 15, 2026</span><span>Robotics</span></div>
+                        <h3 class="blog-title">The Next Generation of AI Urban Robotics</h3>
+                        <p class="blog-excerpt">Exploring how our new PatrolBot units are utilizing advanced neural networks to predict anomalies before they occur.</p>
+                        <a href="404.html" class="read-more">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Post 2 -->
+                <div class="blog-card" data-aos="fade-up" data-aos-delay="100">
+                    <img src="assets/image_47879824.webp" class="blog-image" alt="Smart Grid">
+                    <div class="blog-content">
+                        <div class="blog-meta"><span>Oct 10, 2026</span><span>Infrastructure</span></div>
+                        <h3 class="blog-title">Optimizing the Smart Grid with Edge Computing</h3>
+                        <p class="blog-excerpt">How moving processing power closer to the edge sensors is reducing latency by 90% in our energy distribution network.</p>
+                        <a href="404.html" class="read-more">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Post 3 -->
+                <div class="blog-card" data-aos="fade-up" data-aos-delay="200">
+                    <img src="assets/image_5dc9972b.webp" class="blog-image" alt="Future City">
+                    <div class="blog-content">
+                        <div class="blog-meta"><span>Sep 28, 2026</span><span>Vision</span></div>
+                        <h3 class="blog-title">Designing the Autonomous City of 2035</h3>
+                        <p class="blog-excerpt">A deep dive into the architectural and technological milestones required to achieve a fully autonomous urban ecosystem.</p>
+                        <a href="404.html" class="read-more">Read Article <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research Insights -->
+    <section class="about" style="background-color: var(--bg-main);">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Research <span class="text-gradient">Insights</span></h2>
+                <p>Deep-dive academic whitepapers and case studies from our lead engineers.</p>
+            </div>
+            
+            <div class="solutions-grid" >
+                <div class="solution-card" data-aos="fade-right" data-aos-delay="100" style="padding: 2.5rem; display: flex; flex-direction: column; justify-content: center; background: var(--bg-card); border-left: 3px solid var(--accent-blue);">
+                    <div style="font-size: 0.8rem; color: var(--accent-cyan); margin-bottom: 1rem; font-weight: 600; text-transform: uppercase;">Whitepaper PDF</div>
+                    <h3 style="font-size: 1.5rem; margin-bottom: 1rem;">Quantum Resistance in Urban IoT</h3>
+                    <p style="font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.5rem; color: var(--text-secondary);">An analysis of the timeline for quantum computing threats to existing smart city infrastructures, and the cryptographic methodologies Stackly is implementing to stay ahead.</p>
+                    <a href="404.html" style="color: #fff; font-weight: 600; text-decoration: underline; text-underline-offset: 4px;">Download Report (3.2MB)</a>
+                </div>
+                
+                <div class="solution-card" data-aos="fade-left" data-aos-delay="200" style="padding: 2.5rem; display: flex; flex-direction: column; justify-content: center; background: var(--bg-card); border-left: 3px solid var(--accent-purple);">
+                    <div style="font-size: 0.8rem; color: var(--accent-cyan); margin-bottom: 1rem; font-weight: 600; text-transform: uppercase;">Case Study</div>
+                    <h3 style="font-size: 1.5rem; margin-bottom: 1rem;">Swarm Intelligence for Disaster Relief</h3>
+                    <p style="font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.5rem; color: var(--text-secondary);">How our autonomous drone fleet utilized decentralized swarm algorithms to deliver critical medical supplies during the 2025 simulated earthquake response test.</p>
+                    <a href="404.html" style="color: #fff; font-weight: 600; text-decoration: underline; text-underline-offset: 4px;">Read Online</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="solutions">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Browse by <span class="text-gradient">Category</span></h2>
+            </div>
+            <div class="solutions-grid" >
+                <div class="solution-card" data-aos="fade-up" data-aos-delay="100" style="text-align: center; padding: 2rem;">
+                    <i class="fa-solid fa-robot" style="font-size: 2rem; color: var(--accent-cyan); margin-bottom: 1rem;"></i>
+                    <h3 style="font-size: 1.1rem; margin: 0;">Robotics</h3>
+                </div>
+                <div class="solution-card" data-aos="fade-up" data-aos-delay="200" style="text-align: center; padding: 2rem;">
+                    <i class="fa-solid fa-microchip" style="font-size: 2rem; color: var(--accent-cyan); margin-bottom: 1rem;"></i>
+                    <h3 style="font-size: 1.1rem; margin: 0;">AI & Edge</h3>
+                </div>
+                <div class="solution-card" data-aos="fade-up" data-aos-delay="300" style="text-align: center; padding: 2rem;">
+                    <i class="fa-solid fa-shield" style="font-size: 2rem; color: var(--accent-cyan); margin-bottom: 1rem;"></i>
+                    <h3 style="font-size: 1.1rem; margin: 0;">Security</h3>
+                </div>
+                <div class="solution-card" data-aos="fade-up" data-aos-delay="400" style="text-align: center; padding: 2rem;">
+                    <i class="fa-solid fa-leaf" style="font-size: 2rem; color: var(--accent-cyan); margin-bottom: 1rem;"></i>
+                    <h3 style="font-size: 1.1rem; margin: 0;">Sustainability</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+        <div class="container cta-container" data-aos="fade-up" data-aos-duration="1000">
+            <div class="cta-content">
+                <h2>Stay Updated</h2>
+                <p>Get the latest smart city insights delivered to your inbox.</p>
+            </div>
+            <div class="cta-action">
+                <a href="404.html" class="btn btn-primary btn-large btn-glow">Subscribe to Newsletter</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-col about-col">
+                <a href="index.html" class="logo">
+                    <img src="assets/logo.webp" alt="Stackly Logo" >
+                </a>
+                <p>Leading the revolution in autonomous robotics and smart city infrastructure globally.</p>
+                <div class="social-links">
+                    <a href="404.html"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="404.html"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="404.html"><i class="fa-brands fa-github"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Solutions</h4>
+                <ul>
+                    <li><a href="services.html">Traffic AI</a></li>
+                    <li><a href="technology.html">Smart Grid</a></li>
+                    <li><a href="robots.html">Public Safety</a></li>
+                    <li><a href="project.html">Drone Delivery</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="research.html">Research</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col newsletter-col">
+                <h4>Newsletter</h4>
+                <p>Subscribe to get the latest updates on smart city technology.</p>
+                <form class="newsletter-form" action="404.html">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <p>&copy; 2026 Stackly Solutions. All rights reserved.</p>
+            <div class="legal-links">
+                <a href="404.html">Privacy Policy</a>
+                <a href="404.html">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ once: true, offset: 50, duration: 800 });
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('.navbar');
+            header.classList.toggle('scrolled', window.scrollY > 50);
+        });
+    </script>
+</body>
+</html>
+
+
+
+
+
+

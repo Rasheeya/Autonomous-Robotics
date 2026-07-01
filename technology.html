@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technology - Stackly</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/technology.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo"><img src="assets/logo.webp" alt="Stackly Logo" ></a>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="project.html">Projects</a>
+                <a href="robots.html">Robots</a>
+                <a href="technology.html" class="active">Technology</a>
+                <a href="Services.html">Services</a>
+                <a href="blog.html">Blog</a>
+                <a href="contact.html">Contact</a>
+                <a href="login.html" class="btn btn-primary mobile-login-btn">Login</a>
+            </nav>
+                        <div class="nav-actions"><a href="login.html" class="btn btn-primary">Login</a></div>
+            <button class="mobile-menu-btn" onclick="document.querySelector('.nav-links').classList.toggle('show')"><i class="fa-solid fa-bars"></i></button>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="hero hero-bg-section">
+        <div class="hero-bg-image" style="background-image: url('assets/image_84cc2333.webp');"></div>
+        <div class="hero-bg-overlay"></div>
+        <div class="container hero-content-centered" data-aos="fade-up" data-aos-duration="1000">
+            <div class="badge" style="margin-bottom: 1.5rem;">Core Systems</div>
+            <h1>Our <span class="text-gradient">Technology</span> Stack</h1>
+            <p>Built on cutting-edge AI, machine learning, and decentralized edge computing infrastructure.</p>
+            <div class="hero-buttons">
+            </div>
+        </div>
+    </section>
+
+    <section class="about" style="padding-top: 3rem;">
+        <div class="container about-container" >
+            <div class="about-content" data-aos="fade-up" style="text-align: center;">
+                <h2>Proprietary <span class="text-gradient">NexaCore OS</span></h2>
+                <p style="max-width: 800px; margin: 0 auto 2rem;">A unified operating system that integrates all IoT devices, robotic units, and city sensors into one seamless, real-time control dashboard.</p>
+                <img src="assets/image_2772f525.webp" style="border-radius: 12px; border: var(--card-border); max-width: 800px; width: 100%; box-shadow: var(--glow-shadow);" alt="Technology Dashboard">
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="solutions">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Core <span class="text-gradient">Components</span></h2>
+            </div>
+            <div class="solutions-grid">
+                <div class="solution-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-icon"><i class="fa-solid fa-microchip"></i></div>
+                    <h3>Edge Computing</h3>
+                    <p>Processing data directly at the source for zero-latency autonomous decisions.</p>
+                </div>
+                <div class="solution-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-icon"><i class="fa-solid fa-network-wired"></i></div>
+                    <h3>Neural Networks</h3>
+                    <p>Advanced deep learning models that evolve and adapt to urban patterns.</p>
+                </div>
+                <div class="solution-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card-icon"><i class="fa-solid fa-lock"></i></div>
+                    <h3>Blockchain Security</h3>
+                    <p>Decentralized ledgers ensuring all city data remains immutable and secure.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Security Focus -->
+    <section class="about" style="padding-top: 3rem;">
+        <div class="container about-container">
+            <div class="about-content" data-aos="fade-right">
+                <h2>Military-Grade <span class="text-gradient">Security</span></h2>
+                <p>Every node in the Stackly network is protected by quantum-resistant encryption. We utilize a zero-trust architecture to ensure that compromised hardware cannot infect the broader city grid.</p>
+                <a href="404.html" class="btn btn-secondary mt-4" style="margin-top: 1.5rem;">Read Security Whitepaper</a>
+            </div>
+            <div class="about-image" data-aos="fade-left">
+                <img src="assets/image_3b893907.webp" style="border-radius: 12px; border: var(--card-border);" alt="Server Security">
+            </div>
+        </div>
+    </section>
+
+    <!-- Computer Vision Section -->
+    <section class="about" style="background-color: var(--bg-main);">
+        <div class="container about-container" style="direction: rtl;">
+            <div class="about-content" data-aos="fade-left" style="direction: ltr;">
+                <h2>Advanced <span class="text-gradient">Computer Vision</span></h2>
+                <p>Our robots and drones utilize state-of-the-art computer vision to process environments in real-time, identifying hazards, pedestrians, and structural anomalies with 99.9% accuracy.</p>
+                <ul class="feature-list">
+                    <li><i class="fa-solid fa-eye"></i> Real-time Object Bounding</li>
+                    <li><i class="fa-solid fa-camera-retro"></i> LiDAR & Depth Sensing</li>
+                    <li><i class="fa-solid fa-cloud-arrow-up"></i> Cloud-Synchronized Recognition</li>
+                </ul>
+            </div>
+            <div class="about-image img-hover-zoom" data-aos="fade-right" style="direction: ltr; position: relative;">
+                <img src="assets/image_3979249e.webp" style="border-radius: 12px; border: var(--card-border);" alt="Computer Vision">
+                <!-- Simulated Bounding Boxes -->
+                <div style="position: absolute; top: 30%; left: 40%; width: 50px; height: 100px; border: 2px solid #00ff88; box-shadow: 0 0 10px #00ff88; border-radius: 4px;">
+                    <span style="background: #00ff88; color: #000; font-size: 0.6rem; padding: 2px 4px; position: absolute; top: -15px; left: -2px; font-weight: bold;">Pedestrian 99%</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Innovation Roadmap Timeline -->
+    <section class="solutions">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Innovation <span class="text-gradient">Roadmap</span></h2>
+                <p>Our technological path towards the ultimate autonomous city.</p>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-item left-item" data-aos="fade-right">
+                    <div class="timeline-content">
+                        <h3 style="color: var(--accent-cyan);">Q1 2026: Quantum Security</h3>
+                        <p style="margin:0;">Deploying quantum-resistant algorithms across the entire NexaCore fleet.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item right-item" data-aos="fade-left">
+                    <div class="timeline-content">
+                        <h3 style="color: var(--accent-cyan);">Q3 2026: Swarm AI</h3>
+                        <p style="margin:0;">Introducing swarm intelligence protocols for coordinated disaster response.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item left-item" data-aos="fade-right">
+                    <div class="timeline-content">
+                        <h3 style="color: var(--accent-cyan);">Q1 2027: Neural Grid v2</h3>
+                        <p style="margin:0;">Self-healing energy grids capable of rerouting power autonomously.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-col about-col">
+                <a href="index.html" class="logo">
+                    <img src="assets/logo.webp" alt="Stackly Logo" >
+                </a>
+                <p>Leading the revolution in autonomous robotics and smart city infrastructure globally.</p>
+                <div class="social-links">
+                    <a href="404.html"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="404.html"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="404.html"><i class="fa-brands fa-github"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Solutions</h4>
+                <ul>
+                    <li><a href="services.html">Traffic AI</a></li>
+                    <li><a href="technology.html">Smart Grid</a></li>
+                    <li><a href="robots.html">Public Safety</a></li>
+                    <li><a href="project.html">Drone Delivery</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="research.html">Research</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col newsletter-col">
+                <h4>Newsletter</h4>
+                <p>Subscribe to get the latest updates on smart city technology.</p>
+                <form class="newsletter-form" action="404.html">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <p>&copy; 2026 Stackly Solutions. All rights reserved.</p>
+            <div class="legal-links">
+                <a href="404.html">Privacy Policy</a>
+                <a href="404.html">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ once: true, offset: 50, duration: 800 });
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('.navbar');
+            header.classList.toggle('scrolled', window.scrollY > 50);
+        });
+    </script>
+</body>
+</html>
+
+
+
+
+
+

@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Robots - Stackly</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/robots.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo"><img src="assets/logo.webp" alt="Stackly Logo" ></a>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="project.html">Projects</a>
+                <a href="robots.html" class="active">Robots</a>
+                <a href="technology.html">Technology</a>
+                <a href="Services.html">Services</a>
+                <a href="blog.html">Blog</a>
+                <a href="contact.html">Contact</a>
+                <a href="login.html" class="btn btn-primary mobile-login-btn">Login</a>
+            </nav>
+                        <div class="nav-actions"><a href="login.html" class="btn btn-primary">Login</a></div>
+            <button class="mobile-menu-btn" onclick="document.querySelector('.nav-links').classList.toggle('show')"><i class="fa-solid fa-bars"></i></button>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="hero hero-bg-section">
+        <div class="hero-bg-image" style="background-image: url('assets/image_1b16a726.webp');"></div>
+        <div class="hero-bg-overlay"></div>
+        <div class="container hero-content-centered" data-aos="fade-up" data-aos-duration="1000">
+            <div class="badge" style="margin-bottom: 1.5rem;">Hardware</div>
+            <h1>Autonomous <span class="text-gradient">Robotics</span></h1>
+            <p>Our fleet of advanced autonomous robots designed to maintain, monitor, and service the smart cities of tomorrow.</p>
+            <div class="hero-buttons">
+            </div>
+        </div>
+    </section>
+
+    <!-- Robots Specs Grid -->
+    <section class="solutions" style="padding-top: 3rem;">
+        <div class="container">
+            <div class="solutions-grid" >
+                <!-- Card 1 -->
+                <div class="solution-card" data-aos="fade-up" style="padding: 2rem;">
+                    <div style="text-align: center; margin-bottom: 2rem; position: relative;">
+                        <img src="assets/image_d55d9fa1.webp" style="width: 150px; height: 150px; border-radius: 50%; object-fit: cover; box-shadow: var(--glow-shadow);" alt="Robot 1">
+                        <div style="position: absolute; bottom: 0; right: 25%; background: #00ff88; width: 20px; height: 20px; border-radius: 50%; border: 3px solid var(--bg-main);"></div>
+                    </div>
+                    <h3 style="text-align: center; font-size: 1.5rem;">PatrolBot v2</h3>
+                    <p style="text-align: center; font-size: 0.9rem; margin-bottom: 2rem;">Security & Public Safety</p>
+                    
+                    <div style="margin-bottom: 1rem;">
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 0.3rem;">
+                            <span style="font-size: 0.8rem; text-transform: uppercase;">Battery Life</span>
+                            <span style="font-size: 0.8rem; color: var(--accent-cyan);">48 Hrs</span>
+                        </div>
+                        <div class="progress-container" style="height: 6px; margin: 0;">
+                            <div class="progress-bar" data-width="95%"></div>
+                        </div>
+                    </div>
+                    <div style="margin-bottom: 1rem;">
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 0.3rem;">
+                            <span style="font-size: 0.8rem; text-transform: uppercase;">Top Speed</span>
+                            <span style="font-size: 0.8rem; color: var(--accent-cyan);">25 mph</span>
+                        </div>
+                        <div class="progress-container" style="height: 6px; margin: 0;">
+                            <div class="progress-bar" data-width="60%"></div>
+                        </div>
+                    </div>
+                    <div style="margin-bottom: 1rem;">
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 0.3rem;">
+                            <span style="font-size: 0.8rem; text-transform: uppercase;">Sensory Range</span>
+                            <span style="font-size: 0.8rem; color: var(--accent-cyan);">360° / 500m</span>
+                        </div>
+                        <div class="progress-container" style="height: 6px; margin: 0;">
+                            <div class="progress-bar" data-width="100%"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Card 2 -->
+                <div class="solution-card" data-aos="fade-up" data-aos-delay="100" style="padding: 2rem;">
+                    <div style="text-align: center; margin-bottom: 2rem; position: relative;">
+                        <img src="assets/image_ed5f7e2b.webp" style="width: 150px; height: 150px; border-radius: 50%; object-fit: cover; box-shadow: var(--glow-shadow);" alt="Drone">
+                        <div style="position: absolute; bottom: 0; right: 25%; background: #00ff88; width: 20px; height: 20px; border-radius: 50%; border: 3px solid var(--bg-main);"></div>
+                    </div>
+                    <h3 style="text-align: center; font-size: 1.5rem;">AeroDeliver X</h3>
+                    <p style="text-align: center; font-size: 0.9rem; margin-bottom: 2rem;">Medical & Express Transit</p>
+                    
+                    <div style="margin-bottom: 1rem;">
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 0.3rem;">
+                            <span style="font-size: 0.8rem; text-transform: uppercase;">Flight Time</span>
+                            <span style="font-size: 0.8rem; color: var(--accent-cyan);">90 Mins</span>
+                        </div>
+                        <div class="progress-container" style="height: 6px; margin: 0;">
+                            <div class="progress-bar" data-width="45%"></div>
+                        </div>
+                    </div>
+                    <div style="margin-bottom: 1rem;">
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 0.3rem;">
+                            <span style="font-size: 0.8rem; text-transform: uppercase;">Top Speed</span>
+                            <span style="font-size: 0.8rem; color: var(--accent-cyan);">65 mph</span>
+                        </div>
+                        <div class="progress-container" style="height: 6px; margin: 0;">
+                            <div class="progress-bar" data-width="90%"></div>
+                        </div>
+                    </div>
+                    <div style="margin-bottom: 1rem;">
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 0.3rem;">
+                            <span style="font-size: 0.8rem; text-transform: uppercase;">Payload Cap</span>
+                            <span style="font-size: 0.8rem; color: var(--accent-cyan);">15 lbs</span>
+                        </div>
+                        <div class="progress-container" style="height: 6px; margin: 0;">
+                            <div class="progress-bar" data-width="30%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="solution-card" data-aos="fade-up" data-aos-delay="200" style="padding: 2rem;">
+                    <div style="text-align: center; margin-bottom: 2rem; position: relative;">
+                        <img src="assets/image_88808775.webp" style="width: 150px; height: 150px; border-radius: 50%; object-fit: cover; box-shadow: var(--glow-shadow);" alt="Truck">
+                        <div style="position: absolute; bottom: 0; right: 25%; background: #00ff88; width: 20px; height: 20px; border-radius: 50%; border: 3px solid var(--bg-main);"></div>
+                    </div>
+                    <h3 style="text-align: center; font-size: 1.5rem;">LogisMover Heavy</h3>
+                    <p style="text-align: center; font-size: 0.9rem; margin-bottom: 2rem;">Automated Freight</p>
+                    
+                    <div style="margin-bottom: 1rem;">
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 0.3rem;">
+                            <span style="font-size: 0.8rem; text-transform: uppercase;">Battery Life</span>
+                            <span style="font-size: 0.8rem; color: var(--accent-cyan);">12 Hrs</span>
+                        </div>
+                        <div class="progress-container" style="height: 6px; margin: 0;">
+                            <div class="progress-bar" data-width="85%"></div>
+                        </div>
+                    </div>
+                    <div style="margin-bottom: 1rem;">
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 0.3rem;">
+                            <span style="font-size: 0.8rem; text-transform: uppercase;">Top Speed</span>
+                            <span style="font-size: 0.8rem; color: var(--accent-cyan);">45 mph</span>
+                        </div>
+                        <div class="progress-container" style="height: 6px; margin: 0;">
+                            <div class="progress-bar" data-width="70%"></div>
+                        </div>
+                    </div>
+                    <div style="margin-bottom: 1rem;">
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 0.3rem;">
+                            <span style="font-size: 0.8rem; text-transform: uppercase;">Payload Cap</span>
+                            <span style="font-size: 0.8rem; color: var(--accent-cyan);">80,000 lbs</span>
+                        </div>
+                        <div class="progress-container" style="height: 6px; margin: 0;">
+                            <div class="progress-bar" data-width="100%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Use Cases -->
+    <section class="about" style="background-color: var(--bg-secondary);">
+        <div class="container about-container">
+            <div class="about-content" data-aos="fade-right">
+                <h2>Real-World <span class="text-gradient">Applications</span></h2>
+                <p>From maintaining smart grids to delivering emergency medical supplies, our robots seamlessly integrate into the urban environment.</p>
+                <ul class="feature-list">
+                    <li><i class="fa-solid fa-bolt"></i> Autonomous Grid Maintenance</li>
+                    <li><i class="fa-solid fa-hospital"></i> Emergency Supply Airdrops</li>
+                    <li><i class="fa-solid fa-recycle"></i> Automated Waste Collection</li>
+                </ul>
+            </div>
+            <div class="about-image img-hover-zoom" data-aos="fade-left">
+                <img src="assets/image_22936b2b.webp" style="border-radius: 12px; border: var(--card-border);" alt="Use Cases">
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats" style="margin-top: 4rem;">
+        <div class="container stats-container">
+            <div class="stat-item" data-aos="zoom-in" data-aos-delay="100">
+                <h3 class="counter">50,000+</h3>
+                <p>Units Deployed</p>
+            </div>
+            <div class="stat-item" data-aos="zoom-in" data-aos-delay="200">
+                <h3 class="counter">99.9%</h3>
+                <p>Uptime Reliability</p>
+            </div>
+            <div class="stat-item" data-aos="zoom-in" data-aos-delay="300">
+                <h3 class="counter">0</h3>
+                <p>Carbon Emissions</p>
+            </div>
+            <div class="stat-item" data-aos="zoom-in" data-aos-delay="400">
+                <h3 class="counter">24/7</h3>
+                <p>Active Monitoring</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta">
+        <div class="container cta-container" data-aos="fade-up" data-aos-duration="1000">
+            <div class="cta-content">
+                <h2>Deploy Autonomous Hardware</h2>
+                <p>Upgrade your city's infrastructure with our robotic fleet.</p>
+            </div>
+            <div class="cta-action">
+                <a href="404.html" class="btn btn-primary btn-large btn-glow">Request a Quote</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-col about-col">
+                <a href="index.html" class="logo">
+                    <img src="assets/logo.webp" alt="Stackly Logo" >
+                </a>
+                <p>Leading the revolution in autonomous robotics and smart city infrastructure globally.</p>
+                <div class="social-links">
+                    <a href="404.html"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="404.html"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="404.html"><i class="fa-brands fa-github"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Solutions</h4>
+                <ul>
+                    <li><a href="services.html">Traffic AI</a></li>
+                    <li><a href="technology.html">Smart Grid</a></li>
+                    <li><a href="robots.html">Public Safety</a></li>
+                    <li><a href="project.html">Drone Delivery</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="research.html">Research</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col newsletter-col">
+                <h4>Newsletter</h4>
+                <p>Subscribe to get the latest updates on smart city technology.</p>
+                <form class="newsletter-form" action="404.html">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <p>&copy; 2026 Stackly Solutions. All rights reserved.</p>
+            <div class="legal-links">
+                <a href="404.html">Privacy Policy</a>
+                <a href="404.html">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ once: true, offset: 50, duration: 800 });
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('.navbar');
+            header.classList.toggle('scrolled', window.scrollY > 50);
+            
+            // Progress bar animation trigger
+            document.querySelectorAll('.progress-bar').forEach(bar => {
+                const rect = bar.getBoundingClientRect();
+                if(rect.top < window.innerHeight) {
+                    bar.style.width = bar.getAttribute('data-width');
+                }
+            });
+        });
+    
+        const counters = document.querySelectorAll('.counter');
+        const speed = 100; // lower is faster
+
+        const animateCounters = (entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const counter = entry.target;
+                    // Only run once per element
+                    if (counter.classList.contains('animated')) return;
+                    counter.classList.add('animated');
+
+                    const originalText = counter.innerText.trim();
+                    const match = originalText.match(/^([0-9.,]+)(.*)$/);
+                    
+                    if (match) {
+                        const targetStr = match[1].replace(/,/g, '');
+                        const suffix = match[2];
+                        const target = parseFloat(targetStr);
+                        const isFloat = targetStr.includes('.');
+                        
+                        let count = 0;
+                        const updateCount = () => {
+                            const inc = target / speed;
+                            if (count < target) {
+                                count += inc;
+                                let displayCount = isFloat ? count.toFixed(1) : Math.ceil(count);
+                                // Add commas back if original had them
+                                if (!isFloat && match[1].includes(',')) {
+                                     displayCount = displayCount.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+                                }
+                                counter.innerText = displayCount + suffix;
+                                setTimeout(updateCount, 20);
+                            } else {
+                                counter.innerText = originalText;
+                            }
+                        };
+                        
+                        if (target > 0) {
+                            counter.innerText = "0" + suffix;
+                            updateCount();
+                        }
+                    }
+                    observer.unobserve(counter);
+                }
+            });
+        };
+
+        const counterObserver = new IntersectionObserver(animateCounters, { threshold: 0.5, rootMargin: "0px" });
+        counters.forEach(counter => {
+            counterObserver.observe(counter);
+        });
+</script>
+</body>
+</html>
+
+
+
+
+
+
+
